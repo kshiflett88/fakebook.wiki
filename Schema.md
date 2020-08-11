@@ -20,3 +20,4 @@
 | `created_at` | Datetime | not_null|
 | `updated_at`| Datetime |not_null |
 
+* `author_id` will be connected to a user
