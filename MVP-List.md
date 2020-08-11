@@ -8,6 +8,8 @@
 ## 3. Profiles(2days)
 * Users have a profile picture. 
 * Users can have a bio "About me."
+* Users can have various bio descriptions (religious beliefs, relationship status, job, political affiliation, birthday)
+* Photo album(s)
 
 
 ## 4. Friending (1day)
