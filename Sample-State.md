@@ -38,6 +38,17 @@
                 body: "ITS HOT!"
                 author_id: 2,
             }
+        },
+
+        session: {
+            currentUserId: 1
+        },
+        ui: {
+            modalOpen: true
+        },
+        errors: {
+            login: ["Incorrect username/password combination"],
+            comments: ["Comment cannot be blank"]
         }
         
     }
