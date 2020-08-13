@@ -13,8 +13,7 @@
 
 
 ## 4. Friending (1day)
-* Users can become friends with other users. 
-* Friends can post on other friends walls. 
+* Users can become friends with other users.  
 * Users can unfriend another user. 
 
 
