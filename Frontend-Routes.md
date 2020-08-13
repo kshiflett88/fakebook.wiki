@@ -14,3 +14,16 @@ The following routes, defined in `App`, will render components between `NavBar` 
   * `Sessionform`
 * `/signup`
   * `Sessionform`
+* `/wall`
+  * `WallIndex`
+    * `WallIndexItem`
+* `/:userId`
+  * `ProfileComponent`
+  * `WallIndex`
+    * `WallIndexItem`
+* `/comment/new`
+  * `CommentForm`
+* `/comment/:commentId`
+  * `CommentShow`
+* `/comment/:commentId/edit`
+  * `CommentForm`
