@@ -4,7 +4,7 @@
 
 ## users
 
-*  `GET /api/users` - Returns user profile page with wall of comments
+*  `GET /api/users` - Returns user profile page 
 *  `POST /api/users` - sign up
 
 ## session
