@@ -1,4 +1,4 @@
-## Users
+## users
 
 | **Column Name** | Data Type | Details |
 | ----------- | ----------- | ----------- |
@@ -10,7 +10,7 @@
 | `created_at` | Datetime | not_null|
 | `updated_at`| Datetime |not_null |
 
-## Comments 
+## comments 
 
 | **Column Name** | Data Type | Details |
 | ----------- | ----------- | ----------- |
@@ -23,7 +23,7 @@
 
 * `author_id` will be connected to a user
 
-## Wall 
+## wall 
 
 | **Column Name** | Data Type | Details |
 | ----------- | ----------- | ----------- |
