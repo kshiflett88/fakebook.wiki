@@ -1,4 +1,4 @@
-Welcome to the fakebook wiki!
+Welcome to the [Fakebook](https://fakebook-kodi.herokuapp.com/#/login) wiki!
 
 # Fakebook Design Documents
 
