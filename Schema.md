@@ -14,12 +14,11 @@
 
 | **Column Name** | Data Type | Details |
 | ----------- | ----------- | ----------- |
-
 | `friend_one_id` | Integer | not_null, indexed, foreign_key |
 | `friend_two_id` | Integer | not_null, indexed, foreign_key |
-
 | `created_at` | Datetime | not_null|
 | `updated_at`| Datetime |not_null |
+
 
 * `friend_one_id` and `friend_two_id` will help us keep track of connection between two users. 
 
@@ -27,12 +26,11 @@
 
 | **Column Name** | Data Type | Details |
 | ----------- | ----------- | ----------- |
-
 | `requester_id` | Integer | not_null, indexed, foreign_key |
 | `requestee_id` | Integer | not_null, indexed, foreign_key |
-
 | `created_at` | Datetime | not_null|
 | `updated_at`| Datetime |not_null |
+
 
 * Use these to keep track of pending friend requests
 
