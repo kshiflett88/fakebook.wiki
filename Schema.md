@@ -10,7 +10,33 @@
 | `created_at` | Datetime | not_null|
 | `updated_at`| Datetime |not_null |
 
-## comments 
+## friendships  
+
+| **Column Name** | Data Type | Details |
+| ----------- | ----------- | ----------- |
+
+| `friend_one_id` | Integer | not_null, indexed, foreign_key |
+| `friend_two_id` | Integer | not_null, indexed, foreign_key |
+
+| `created_at` | Datetime | not_null|
+| `updated_at`| Datetime |not_null |
+
+* `friend_one_id` and `friend_two_id` will help us keep track of connection between two users. 
+
+## friend_requests 
+
+| **Column Name** | Data Type | Details |
+| ----------- | ----------- | ----------- |
+
+| `requester_id` | Integer | not_null, indexed, foreign_key |
+| `requestee_id` | Integer | not_null, indexed, foreign_key |
+
+| `created_at` | Datetime | not_null|
+| `updated_at`| Datetime |not_null |
+
+* Use these to keep track of pending friend requests
+
+## post 
 
 | **Column Name** | Data Type | Details |
 | ----------- | ----------- | ----------- |
@@ -21,18 +47,5 @@
 | `created_at` | Datetime | not_null|
 | `updated_at`| Datetime |not_null |
 
-* `author_id` will be connected to a user
+* `wall_id` will be connected to a user's id.
 
-## wall 
-
-| **Column Name** | Data Type | Details |
-| ----------- | ----------- | ----------- |
-| `id` | Integer | not_null |
-| `user_id` | Integer | not_null, indexed, foreign_key |
-| `comment_id` | Integer | not_null, indexed, foreign_key |
-| `body`| String | not_null |
-| `created_at` | Datetime | not_null|
-| `updated_at`| Datetime |not_null |
-
-* `user_id` will be connected to user to show whose wall.
-* `comment_id` will be connected to comments giving access to author
